@@ -1,0 +1,5 @@
+{
+  "name": "Vibe Coder",
+  "description": "A production-ready vibe coding app with voice-to-voice capabilities, animated templates, and drag-and-drop functionality.",
+  "requestFramePermissions": ["microphone"]
+}
